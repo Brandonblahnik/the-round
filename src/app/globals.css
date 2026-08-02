@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --background: #111111;
+  --panel: #171716;
+  --ink: #f2f0ea;
+  --ink-muted: #a8a49a;
+  --gold: #c9a84c;
+  --border: #2a2a28;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-gold: var(--gold);
+  --color-border: var(--border);
+  --font-serif: var(--font-libre-caslon), Georgia, serif;
+  --font-sans: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--gold);
+  color: #111111;
+}
